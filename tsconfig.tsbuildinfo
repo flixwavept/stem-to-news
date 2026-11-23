@@ -1,0 +1,1 @@
+{"root":["./src/app.tsx","./src/main.tsx","./src/types.ts","./src/components/flashcardview.tsx","./src/components/matchinggameview.tsx","./src/components/newspaperview.tsx","./src/components/quiz3view.tsx","./src/components/shortanswerview.tsx","./src/components/studyview.tsx","./src/data/articles.ts","./src/data/terms.ts","./src/utils/storage.ts"],"version":"5.8.3"}
